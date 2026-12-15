@@ -1,0 +1,11 @@
+.preview-store/
+.openai/
+dist/
+node_modules/
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.log
+.DS_Store
